@@ -1,0 +1,9 @@
+I componenti che useremo in questo progetto sono:
+
+-Microcontrollore ESP32.
+-Sensore Ultrasuono HY-SRF05.
+-Sensore Di Temperatura DS18B20.
+-Display LCD 16X2.
+-BreadBoard.
+-Cavu Jumper.
+-Resistanza 4.7KΩ e (1X 1KΩ, 1X 2KΩ).
