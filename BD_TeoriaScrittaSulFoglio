@@ -1,0 +1,11 @@
+Dobbiamo fare un progetto dove un microcontrollore andrà a leggere la temperatura attuale di quell'ambiente, usando un sensore di temperatura nel nostro caso DS18B20,
+poi penso che andrà a mandare un segnale e poi quando quel segnale ritornerà al microcontrollore andrà a misurare il tempo impiegato.
+Tutto questo lo fara grazie a un codice de che lo farò con l'intelligenza artificiale, come linguaggio useremo l'Arduino IDE. che sono gia presenti delle librerie
+già installate e in caso se non ci fossero mi informero.Ovviamente tutto questo verrà collegato a una breadboard coi vari collegamenti. 
+Come microcontrollore userò un ESP32, potevo usare anche un Arduino ma non lo farò perché l'ESP32 è molto più potente. Per il sensore di sonar userò HY-SRF05
+oppure HC-SR04. Il risultato lo mostrerò grazie a un display (puo comprendere al massimo di32 caratteri 16x2!). Adesso parliamo dell'obiettivo principale:
+la cosa che faremo noi è un mini radar dove andrà a mostrare la distanza precisa tra il circuito stesso [in realtà è solo HY-SRF05] e di un oggetto.
+Adesso vi spiego perché ci saranno questi componenti e tutto quanto. Il sonar manda un segnale elettromagnetico che tocca l'oggetto che vorremmo rintracciare, il
+segnale ritornerà poi al sonar, quindi il programma calcola il tempo impiegato e lo divide per 2 (perché va e ritorna, e a noi interessa solo una di questi parametri)
+e userò anche la temperatura perché penso che se la temperatura si raffredda ci metterà più tempo, invece se fa caldo ci metterà meno tempo.su questo non sono sicuro,
+e tutte le vari formule le andrò a cercare.
